@@ -1,0 +1,1 @@
+This repository is made for Lab 3 of Case Study Project - Lab 03 – Repository Management Using Git & GitHub/GitLab.
